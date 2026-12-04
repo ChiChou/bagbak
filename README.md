@@ -18,9 +18,14 @@ This decryption approach is no longer recommended. It requires running the targe
 
 Alternatives based on `mremap_encrypted`:
 
-- [UnFairPlay](https://github.com/subdiox/UnFairPlay) (with some tweak, it also works on jailbroken iOS)
-- [unfaird](https://github.com/Lakr233/unfaird)
-- [macOSAppstoreDecrypter](https://github.com/34306/macOSAppstoreDecrypter)
+- [subdiox/UnFairPlay](https://github.com/subdiox/UnFairPlay) (with some tweak, it also works on jailbroken iOS)
+- [Lakr233/unfaird](https://github.com/Lakr233/unfaird)
+- [34306/macOSAppstoreDecrypter](https://github.com/34306/macOSAppstoreDecrypter)
+
+Alternatives that are completely offline and static, without an iPhone:
+
+- [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
+- [blacktop/ipsw](https://blacktop.github.io/ipsw/docs/guides/offline-ipa)
 
 ## Prerequisites
 

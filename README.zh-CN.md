@@ -16,9 +16,14 @@ _这个项目的名字没有任何含义，我写代码的时候正在听那首�
 
 推荐基于 `mremap_encrypted` 的方案：
 
-- [UnFairPlay](https://github.com/subdiox/UnFairPlay)（略作修改可在越狱 iOS 上使用）
-- [unfaird](https://github.com/Lakr233/unfaird)
-- [macOSAppstoreDecrypter](https://github.com/34306/macOSAppstoreDecrypter)
+- [subdiox/UnFairPlay](https://github.com/subdiox/UnFairPlay)（略作修改可在越狱 iOS 上使用）
+- [Lakr233/unfaird](https://github.com/Lakr233/unfaird)
+- [34306/macOSAppstoreDecrypter](https://github.com/34306/macOSAppstoreDecrypter)
+
+静态纯离线方案，无需 iPhone：
+
+- [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
+- [blacktop/ipsw](https://blacktop.github.io/ipsw/docs/guides/offline-ipa)
 
 ## 环境要求
 
